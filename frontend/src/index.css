@@ -1,0 +1,61 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Outfit:wght@400;500;600;700;800&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    font-size: 16px;
+    -webkit-text-size-adjust: 100%;
+    text-size-adjust: 100%;
+  }
+
+  body {
+    @apply bg-slate-50 text-slate-900 font-sans antialiased min-h-screen selection:bg-forest-200 selection:text-forest-900;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Outfit', 'Inter', sans-serif;
+  }
+}
+
+/* Custom Accessibility & Large Touch Targets for Rural Workers */
+.touch-target {
+  min-height: 48px;
+  min-width: 48px;
+}
+
+/* Print Optimization for Digital Trust Card */
+@media print {
+  body * {
+    visibility: hidden;
+  }
+  #printable-trust-card, #printable-trust-card * {
+    visibility: visible;
+  }
+  #printable-trust-card {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100%;
+    margin: 0;
+    padding: 0;
+    box-shadow: none;
+    border: 2px solid #0f4c3a;
+  }
+  .no-print {
+    display: none !important;
+  }
+}
+
+/* Smooth pulse & speech animations */
+@keyframes voice-wave {
+  0%, 100% { transform: scaleY(0.4); }
+  50% { transform: scaleY(1.2); }
+}
+
+.animate-wave-1 { animation: voice-wave 1.2s ease-in-out infinite; }
+.animate-wave-2 { animation: voice-wave 1.2s ease-in-out infinite 0.2s; }
+.animate-wave-3 { animation: voice-wave 1.2s ease-in-out infinite 0.4s; }
+.animate-wave-4 { animation: voice-wave 1.2s ease-in-out infinite 0.6s; }
