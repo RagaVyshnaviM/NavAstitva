@@ -192,4 +192,4 @@ NavAstitva handles database setup automatically upon backend launch:
 
 ## 10. License & Rights
 
-NavAstitva Platform © 2026. Developed for Smart India Hackathon (SIH 2026). All Rights Reserved.
+NavAstitva Platform © 2026. All Rights Reserved.
