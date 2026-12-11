@@ -6,12 +6,13 @@
 ## Overview
 NavAstitva is a multilingual, video-first platform that empowers rural and informal skilled workers in India by connecting them with employers/clients through AI-powered skill verification and matchmaking. The platform goes beyond traditional job boards by offering:
 
-Escrow-based secure payments to ensure fair wages
-Job and contract posting for employers/clients, creating transparent work opportunities and freelance contracts
-Skill trust card for workers, showcasing verified skills that can open doors to multiple opportunities across sectors
-Voice-activated interfaces and assisted onboarding to bridge the digital divide
-Offline support and AI-driven trust ratings to build confidence between workers and employers/clients
-By combining skill verification, secure payments, and discoverable skill profiles, NavAstitva not only connects workers to immediate jobs and freelance contracts but also empowers them for future business opportunities and long-term career growth.
+- Escrow-based secure payments to ensure fair wages
+- Job and contract posting for employers/clients, creating transparent work opportunities and freelance contracts
+- Skill trust card for workers, showcasing verified skills that can open doors to multiple opportunities across sectors
+- Voice-activated interfaces and assisted onboarding to bridge the digital divide
+- Offline support and AI-driven trust ratings to build confidence between workers and employers/clients
+- By combining skill verification, secure payments, and discoverable skill profiles
+- NavAstitva not only connects workers to immediate jobs and freelance contracts but also empowers them for future business opportunities and long-term career growth.
 
 Target Audience
 Workers
