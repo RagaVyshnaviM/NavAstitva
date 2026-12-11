@@ -34,16 +34,16 @@ India's rural skilled workforce—comprising artisans, electricians, carpenters,
 
 The Challenge:
 
-Digital Exclusion: Over 65% of India's population lives in rural areas, where digital literacy and English proficiency are limited. Traditional job platforms require formal resumes and English skills, automatically excluding millions of capable workers from jobs and freelance contracts.
-Trust Deficit: Without formal credentials or verifiable work history, skilled workers struggle to prove their capabilities to distant employers/clients, leading to exploitation by middlemen who take 20-30% commissions.
-Economic Inequality: Rural workers often earn 40-50% less than their urban counterparts for the same skills, not due to lack of ability, but lack of access to fair-paying jobs, contracts, and business opportunities.
-Dignity Gap: The absence of portable, verifiable credentials means workers must repeatedly prove themselves, undermining their dignity and professional identity.
+- Digital Exclusion: Over 65% of India's population lives in rural areas, where digital literacy and English proficiency are limited. Traditional job platforms require formal resumes and English skills, automatically excluding millions of capable workers from jobs and freelance contracts.
+- Trust Deficit: Without formal credentials or verifiable work history, skilled workers struggle to prove their capabilities to distant employers/clients, leading to exploitation by middlemen who take 20-30% commissions.
+- Economic Inequality: Rural workers often earn 40-50% less than their urban counterparts for the same skills, not due to lack of ability, but lack of access to fair-paying jobs, contracts, and business opportunities.
+- Dignity Gap: The absence of portable, verifiable credentials means workers must repeatedly prove themselves, undermining their dignity and professional identity.
 
 The Opportunity: NavAstitva leverages India's growing smartphone penetration (750+ million users) and expanding 4G/5G networks to create an inclusive platform that:
-Preserves Dignity: Workers showcase skills through video demonstrations in their own language, maintaining pride in their craft
-Builds Trust: AI-powered verification creates objective skill assessments, replacing subjective bias with data-driven trust scores
-Ensures Fairness: Transparent wage recommendations and escrow payments protect workers from exploitation
-Enables Mobility: Portable Skill Trust Cards allow workers to carry their verified reputation across platforms and geographies
+- Preserves Dignity: Workers showcase skills through video demonstrations in their own language, maintaining pride in their craft
+- Builds Trust: AI-powered verification creates objective skill assessments, replacing subjective bias with data-driven trust scores
+- Ensures Fairness: Transparent wage recommendations and escrow payments protect workers from exploitation
+- Enables Mobility: Portable Skill Trust Cards allow workers to carry their verified reputation across platforms and geographies
 
 ---
 
