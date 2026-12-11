@@ -14,14 +14,15 @@ NavAstitva is a multilingual, video-first platform that empowers rural and infor
 - By combining skill verification, secure payments, and discoverable skill profiles
 - NavAstitva not only connects workers to immediate jobs and freelance contracts but also empowers them for future business opportunities and long-term career growth.
 
-Target Audience
+Target Audience :
 Workers
 Our platform empowers skilled rural workers to access verified job opportunities, freelance contracts and fair pay. It serves a wide range of workers, such as:
 
 Carpenters, craftsmen, decorators
 Women cooks, home chefs, delivery personnel
 Electricians, plumbers, tutors, and other local service providers
-Employers / Clients
+
+Employers / Clients :
 Businesses, SMEs, or individual clients who need trusted, skilled workers for jobs or freelance contracts. They benefit from:
 
 Access to verified talent through AI skill verification
