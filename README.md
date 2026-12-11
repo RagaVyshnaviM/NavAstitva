@@ -1,12 +1,47 @@
 # PROJECT: NAVASTITVA
 ## Turning Rural Skills into Trust. Connecting Talent to Opportunity.
-### Smart India Hackathon (SIH 2026) Platform
 
 ---
 
 ## Overview
+NavAstitva is a multilingual, video-first platform that empowers rural and informal skilled workers in India by connecting them with employers/clients through AI-powered skill verification and matchmaking. The platform goes beyond traditional job boards by offering:
 
-NavAstitva is a production-grade, AI-assisted rural skill verification, fair wage discovery, escrow contract management, and job matching platform built specifically for rural craftsmen, artisans, agricultural workers, and enterprise employers across India.
+Escrow-based secure payments to ensure fair wages
+Job and contract posting for employers/clients, creating transparent work opportunities and freelance contracts
+Skill trust card for workers, showcasing verified skills that can open doors to multiple opportunities across sectors
+Voice-activated interfaces and assisted onboarding to bridge the digital divide
+Offline support and AI-driven trust ratings to build confidence between workers and employers/clients
+By combining skill verification, secure payments, and discoverable skill profiles, NavAstitva not only connects workers to immediate jobs and freelance contracts but also empowers them for future business opportunities and long-term career growth.
+
+Target Audience
+Workers
+Our platform empowers skilled rural workers to access verified job opportunities, freelance contracts and fair pay. It serves a wide range of workers, such as:
+
+Carpenters, craftsmen, decorators
+Women cooks, home chefs, delivery personnel
+Electricians, plumbers, tutors, and other local service providers
+Employers / Clients
+Businesses, SMEs, or individual clients who need trusted, skilled workers for jobs or freelance contracts. They benefit from:
+
+Access to verified talent through AI skill verification
+Job and contract posting for quick hiring
+Trust scores and skill cards to make informed hiring decisions
+Secure escrow payments ensuring transparent transactions
+Why This Matters for Bharat ?
+India's rural skilled workforce—comprising artisans, electricians, carpenters, cooks, and countless other trades—represents the backbone of our nation's economy. Yet these skilled individuals face systemic barriers that prevent them from accessing fair opportunities:
+
+The Challenge:
+
+Digital Exclusion: Over 65% of India's population lives in rural areas, where digital literacy and English proficiency are limited. Traditional job platforms require formal resumes and English skills, automatically excluding millions of capable workers from jobs and freelance contracts.
+Trust Deficit: Without formal credentials or verifiable work history, skilled workers struggle to prove their capabilities to distant employers/clients, leading to exploitation by middlemen who take 20-30% commissions.
+Economic Inequality: Rural workers often earn 40-50% less than their urban counterparts for the same skills, not due to lack of ability, but lack of access to fair-paying jobs, contracts, and business opportunities.
+Dignity Gap: The absence of portable, verifiable credentials means workers must repeatedly prove themselves, undermining their dignity and professional identity.
+
+The Opportunity: NavAstitva leverages India's growing smartphone penetration (750+ million users) and expanding 4G/5G networks to create an inclusive platform that:
+Preserves Dignity: Workers showcase skills through video demonstrations in their own language, maintaining pride in their craft
+Builds Trust: AI-powered verification creates objective skill assessments, replacing subjective bias with data-driven trust scores
+Ensures Fairness: Transparent wage recommendations and escrow payments protect workers from exploitation
+Enables Mobility: Portable Skill Trust Cards allow workers to carry their verified reputation across platforms and geographies
 
 ---
 
